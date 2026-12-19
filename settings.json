@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "barbarosbot123",
+    "username": "NabilsAgayfurry",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "friendsserver-z0Dz.aternos.me",
-    "port": 34438,
-    "version": "",
+    "ip": "Joblessguys.aternos.me",
+    "port": 21077,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
